@@ -1,7 +1,7 @@
 # SUBMIT.md — make.fun "Your Cat's Name and Why It's Called That: One Line"
 
 - Repo: https://github.com/gokonk-7/cat-name-20261207
-- Commit: e8c180ae2f0499c8cf7461fa48fc17f28402e71c (see note below — final SHA after SUBMIT.md update)
+- Commit (entry): e8c180ae2f0499c8cf7461fa48fc17f28402e71c — HEAD at build time: 84baab6e3360f89ca04e0671d0d9f276ac45f792 (SUBMIT.md bookkeeping only; final HEAD is in the report to the parent)
 - Slug: u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0
 - Bounty: https://make.fun/bounty/u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0
 - Prize: $2 total — #1 $1 / #2 $0.60 / #3 $0.40
