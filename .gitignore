@@ -1,0 +1,17 @@
+# make.fun kit and competition data — never committed
+kit/
+kit.zip
+kit-extract/
+competition.json
+requirements.json
+
+# bundle artifacts and transcripts
+*.tar.gz
+transcripts/
+
+# python
+__pycache__/
+*.pyc
+
+# harness output
+/output/
